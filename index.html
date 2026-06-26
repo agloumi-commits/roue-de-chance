@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roue de la Chance - MobiArchitects</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- New Ball Transition -->
+    <img src="balon_compressed.png" id="flyBall" class="fly-ball" alt="World Cup Ball">
+
+    <div class="container" id="mainGame" style="opacity: 0;">
+        <header>
+            <h1>Tournez la <span class="highlight">Roue</span> et Gagnez !</h1>
+            <p>De superbes cadeaux vous attendent !</p>
+        </header>
+
+        <main>
+            <div class="wheel-wrapper">
+                <div class="pointer"></div>
+                <canvas id="wheelCanvas" width="550" height="550"></canvas>
+                <div class="center-logo">
+                    <img src="Le logo dyal MobiArchitects li ghaykon lwsst.png" alt="MobiArchitects Logo" id="centerLogoImg" onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSI1MCIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzNiODJmNiI+TE9HTzwvdGV4dD48L3N2Zz4='">
+                </div>
+                <!-- Support / Stand -->
+                <div class="stand"></div>
+                <div class="stand-base"></div>
+            </div>
+
+            <!-- Big Pulse Button -->
+            <button id="spinBtn" class="spin-btn">
+                <span>🎯</span> TOURNER ICI
+            </button>
+        </main>
+
+        <!-- Result Modal -->
+        <div id="resultModal" class="modal">
+            <div class="modal-content">
+                <h2 id="modalTitle">Résultat</h2>
+                <div id="modalImageContainer"></div>
+                <p id="modalText"></p>
+                <button id="closeModal" class="close-btn">Continuer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="bgMusic" src="bg-music.webm" preload="auto" loop></audio>
+    <audio id="winSound" src="freesound_community-cheering-and-clapping-crowd-1-5995.mp3" preload="auto"></audio>
+    <audio id="loseSound" src="universfield-crowd-shocked-reaction-352766.mp3" preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
